@@ -2,7 +2,7 @@
 
 A local Streamlit application for password education, strength estimation and secure password generation. This earlier project extends the portfolio's foundational command-line Password Security Auditor with a graphical interface and third-party libraries.
 
-[Back to learning section](../../README.md) · [Portfolio home](../../../README.md)
+[Back to learning section](../../README.md) · [Portfolio home](../../../README.md) · [Architecture diagram](../../../architecture-diagrams/README.md#password-strength-checker)
 
 ## Features
 
