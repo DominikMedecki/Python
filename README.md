@@ -28,7 +28,7 @@ Each project includes source code, execution instructions, example usage, techni
 | [01 – Python Fundamentals](01-python-fundamentals/README.md) | Tasks 1–4: print, variables, input, operators, conditionals | Finance Calculator, Password Security Auditor |
 | [02 – Python Logic and Data Structures](02-python-logic-and-data-structures/README.md) | Tasks 5–10: nested conditions, loops, Boolean logic, lists, tuples, dictionaries | Network Device Inventory, Network Log Analyser |
 | [03 – Python Functions and Modules](03-python-functions-and-modules/README.md) | Functions, parameters, return values, scope and validation loops | [Firewall Simulation](03-python-functions-and-modules/projects/01-firewall-simulation/README.md) |
-| [04 – Python File Handling and Networking](04-python-file-handling-and-networking/README.md) | Planned: text files, structured data and reporting | [Port Scanner v1.0 (planned)](04-python-file-handling-and-networking/projects/01-port-scanner/README.md) |
+| [04 – Python File Handling and Networking](04-python-file-handling-and-networking/README.md) | Text files, structured data and reporting | [Port Scanner v1.0](04-python-file-handling-and-networking/projects/01-port-scanner/README.md) |
 
 ## Getting started
 
