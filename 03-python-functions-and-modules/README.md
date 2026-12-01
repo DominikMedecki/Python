@@ -21,4 +21,6 @@ This section builds on Python fundamentals, control flow and data structures by 
 
 ## Learning notes
 
+[Functions and reusable code](notes/functions.md) covers the concepts practised during development.
+
 Version 1.0 demonstrates function definitions, parameters, return values, local scope, function calls and validation loops. See the project README for development notes and debugging examples.
