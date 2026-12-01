@@ -2,7 +2,7 @@
 
 A Python command-line application that models firewall decisions for fictional network traffic. Developed as my first project focused on reusable functions, this application combines Python fundamentals with defensive networking concepts.
 
-[Back to learning section](../../README.md) · [Portfolio home](../../../README.md)
+[Back to learning section](../../README.md) · [Portfolio home](../../../README.md) · [Architecture diagram](../../../architecture-diagrams/README.md#firewall-simulation)
 
 ## Overview
 
