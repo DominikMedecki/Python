@@ -16,4 +16,4 @@ This section will build on reusable functions by introducing file processing, st
 
 ## Practical projects
 
-- [Port Scanner v1.0 – offline inventory analyser](projects/01-port-scanner/README.md) — planned.
+- [Port Scanner v1.0 – offline inventory analyser](projects/01-port-scanner/README.md) — version 1.0 available.
