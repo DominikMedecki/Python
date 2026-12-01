@@ -2,7 +2,7 @@
 
 A Python command-line utility that reads a supplied sample authentication log and summarises successful and failed login events for educational SOC analysis.
 
-[Back to learning section](../../README.md) · [Portfolio home](../../../README.md)
+[Back to learning section](../../README.md) · [Portfolio home](../../../README.md) · [Architecture diagram](../../../architecture-diagrams/README.md#network-log-analyser)
 
 ## Overview
 
