@@ -14,7 +14,7 @@ The application accepts manually entered traffic records, validates their fields
 
 - Interactive menu with five options.
 - IPv4 address, port and protocol validation.
-- Fictional firewall policy displayed as structured records.
+- Firewall rules with optional source and destination IPv4 CIDR filters.
 - Simulated ALLOW and DENY decisions.
 - Activity logging and summary statistics.
 - Retry loops that handle invalid input without ending the session.
@@ -29,7 +29,7 @@ The application accepts manually entered traffic records, validates their fields
 | Conditional statements and loops | Navigate menus and process records |
 | Exception handling | Handle invalid IPv4 addresses and numeric input |
 | Generator expressions | Count recorded decisions |
-| `ipaddress` | Validate manually entered IPv4 addresses |
+| `ipaddress` | Validate IPv4 addresses and check whether they belong to configured networks |
 | `main()` and `__name__` | Organise program execution |
 
 ## Requirements
@@ -86,6 +86,24 @@ The main menu delegates responsibilities to eleven functions. Each traffic recor
 | `display_activity_logs()` | Display recorded activity |
 | `display_summary()` | Report session totals |
 
+### Configure a rule
+
+Edit the rule dictionaries in `firewall_rules` in [main.py](main.py). Each rule matches a destination port and protocol. Add `source_cidr`, `destination_cidr`, or both to restrict the rule by IPv4 network. The rules menu displays `Any` for each omitted filter. The four built-in rules omit both filters.
+
+For example, replace the built-in HTTPS rule with this dictionary to allow TCP traffic on port 443 from `192.0.2.0/24` to `198.51.100.0/24`.
+
+```python
+{
+    "port": 443,
+    "protocol": "TCP",
+    "source_cidr": "192.0.2.0/24",
+    "destination_cidr": "198.51.100.0/24",
+    "action": "ALLOW",
+}
+```
+
+All configured fields must match for a rule to apply. The simulator uses the first matching rule and returns `DENY` if no rule matches.
+
 ## Problems encountered and solutions
 
 | Problem | Solution and lesson learned |
@@ -115,7 +133,7 @@ Manual testing was completed by the author. Additional automated smoke checks re
 
 ## Limitations
 
-This is an offline educational simulation. All input is manually entered. The source and destination IP addresses are validated and recorded. The simplified policy uses destination port and protocol. Records are stored in memory for the current session. No live network traffic is captured or filtered.
+This is an offline educational simulation. All input is manually entered. The source and destination IP addresses are validated and recorded. Records are stored in memory for the current session. No live network traffic is captured or filtered.
 
 ## What I learned
 
