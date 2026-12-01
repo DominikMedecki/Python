@@ -1,0 +1,19 @@
+# Python File Handling and Networking
+
+[Back to portfolio](../README.md)
+
+## Overview
+
+This section will build on reusable functions by introducing file processing, structured records and report generation for IT and networking scenarios.
+
+## Planned learning
+
+- Reading and writing text, CSV and JSON files.
+- Validating structured records.
+- Exception handling for file operations.
+- Organising reusable modules.
+- Producing inventory and diagnostic reports.
+
+## Practical projects
+
+- [Port Scanner v1.0 – offline inventory analyser](projects/01-port-scanner/README.md) — planned.
