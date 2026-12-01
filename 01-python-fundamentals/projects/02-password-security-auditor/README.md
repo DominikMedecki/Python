@@ -2,7 +2,7 @@
 
 A local command-line utility that evaluates a sample password against five educational complexity criteria.
 
-[Back to learning section](../../README.md) · [Portfolio home](../../../README.md)
+[Back to learning section](../../README.md) · [Portfolio home](../../../README.md) · [Architecture diagram](../../../architecture-diagrams/README.md#password-security-auditor)
 
 ## Overview
 
