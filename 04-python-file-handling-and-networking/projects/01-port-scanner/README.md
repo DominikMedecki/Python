@@ -2,7 +2,7 @@
 
 A Python command-line utility for reviewing saved port inventory records and summarising the recorded device, protocol and status information.
 
-[Back to learning section](../../README.md) · [Portfolio home](../../../README.md)
+[Back to learning section](../../README.md) · [Portfolio home](../../../README.md) · [Architecture diagram](../../../architecture-diagrams/README.md#port-inventory-analyser)
 
 ## Overview
 
