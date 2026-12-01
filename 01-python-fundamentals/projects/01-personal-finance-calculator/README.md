@@ -2,7 +2,7 @@
 
 A command-line budgeting tool that calculates monthly expenses, remaining income and progress towards a savings goal.
 
-[Back to learning section](../../README.md) · [Portfolio home](../../../README.md)
+[Back to learning section](../../README.md) · [Portfolio home](../../../README.md) · [Architecture diagram](../../../architecture-diagrams/README.md#personal-finance-calculator)
 
 ## Overview
 
