@@ -2,7 +2,7 @@
 
 An interactive command-line inventory for manually maintaining network asset records and their operational status.
 
-[Back to learning section](../../README.md) · [Portfolio home](../../../README.md)
+[Back to learning section](../../README.md) · [Portfolio home](../../../README.md) · [Architecture diagram](../../../architecture-diagrams/README.md#network-device-inventory)
 
 ## Overview
 
