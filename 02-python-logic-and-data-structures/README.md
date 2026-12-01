@@ -1,8 +1,15 @@
-# 🐍 Python Fundamentals
+# Python Logic and Data Structures – Tasks 5–10
+
+[Back to portfolio](../README.md)
+
+## Practical projects
+
+- [Network Device Inventory](projects/01-network-device-inventory/README.md) — asset record management and IPv4 validation.
+- [Network Log Analyser](projects/02-network-log-analyser/README.md) — authentication log analysis and reporting.
 
 ## Overview
 
-This repository documents my journey learning Python, starting with the fundamentals and gradually introducing more advanced programming concepts.
+This section documents my journey learning Python, starting with the fundamentals and gradually introducing more advanced programming concepts.
 
 Each task focuses on a specific Python technique, supported by practical coding exercises designed to develop my understanding through hands-on experience.
 

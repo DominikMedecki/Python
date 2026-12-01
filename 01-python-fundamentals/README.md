@@ -1,5 +1,12 @@
 # Python Fundamentals – Tasks 1–4
 
+[Back to portfolio](../README.md)
+
+## Practical projects
+
+- [Personal Finance Calculator](projects/01-personal-finance-calculator/README.md) — arithmetic, input and business logic.
+- [Password Security Auditor](projects/02-password-security-auditor/README.md) — string processing and security-related validation.
+
 ## Task 1 – Introduction to Python and the Print Function
 
 ### Setting up Python
@@ -371,5 +378,3 @@ if (age >= 18):
 **Explanation:**
 
 Conditional statements let programs make decisions and respond differently based on the information provided. `if`, `elif`, and `else` form the foundation of decision-making in Python, while logical operators such as `or` and `and` let you check multiple conditions at once.
-
-

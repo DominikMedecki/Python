@@ -1,120 +1,53 @@
-# Python Learning Portfolio
+# Python Portfolio – IT & Cybersecurity
 
-A collection of Python learning exercises, notes and practical projects documenting my progression from beginner programming concepts towards more advanced Python development.
+I am Dominik Medecki. With a background in Computer Science for Game Development, I am developing practical Python skills for IT support, network administration and cybersecurity. This portfolio documents my learning through hands-on exercises and command-line applications.
 
-This repository serves as a record of my learning journey, with each section focusing on specific Python concepts and techniques. As I develop my skills, I apply what I have learned through practical projects, including applications based on IT administration and cybersecurity scenarios.
+## Featured projects
 
----
-
-## Learning Path
-
-My Python learning is organised into structured sections, progressing from fundamental programming concepts towards more advanced techniques.
-
-### 01 – Python Fundamentals
-
-**Focus:** Understanding the foundations of Python programming.
-
-This section covers the essential concepts required to begin developing Python applications.
-
-**Topics covered:**
-- Introduction to Python and the `print()` function.
-- Variables and data types.
-- User input and type conversion.
-- Arithmetic, comparison and logical operators.
-- Conditional statements.
-- Basic programming exercises.
-
-**Practical projects:**
-- Personal Finance Calculator.
-- Password Security Auditor.
-
-[Explore Python Fundamentals](01%20%E2%80%93%20Python%20Fundamentals/README.MD)
-
----
-
-### 02 – Python Logic and Data Structures
-
-**Focus:** Developing more structured programmes using control flow and data structures.
-
-This section builds upon the fundamentals by introducing techniques for managing information, controlling programme execution and creating more interactive applications.
-
-**Topics covered:**
-- Nested conditional statements.
-- `for` and `while` loops.
-- Chained conditions and Boolean logic.
-- Lists and list methods.
-- Tuples and immutability.
-- Dictionaries and key-value pairs.
-
-**Practical projects:**
-- Network Device Inventory.
-
-[Explore Python Logic and Data Structures](02-Python-Logic-and-Data-Structures/README.md)
-
----
-
-## Practical Projects
-
-The repository includes practical projects designed to apply the Python concepts covered in each learning section.
-
-| Project | Description | Learning Section |
+| Project | Application area | Technical skills |
 |---|---|---|
-| Personal Finance Calculator | Calculates expenses, remaining balance and monthly budget percentages. | Python Fundamentals |
-| Password Security Auditor | Evaluates password strength using different security criteria. | Python Fundamentals |
-| Network Device Inventory | Manages network devices, validates IPv4 addresses and tracks device status. | Logic and Data Structures |
+| [Network Log Analyser](02-python-logic-and-data-structures/projects/02-network-log-analyser/README.md) | Cybersecurity / SOC | Authentication log analysis, file handling, reporting |
+| [Network Device Inventory](02-python-logic-and-data-structures/projects/01-network-device-inventory/README.md) | IT support / network administration | Asset records, IPv4 validation, data structures |
+| [Password Security Auditor](01-python-fundamentals/projects/02-password-security-auditor/README.md) | Cybersecurity fundamentals | Password complexity, string processing, Boolean logic |
+| [Personal Finance Calculator](01-python-fundamentals/projects/01-personal-finance-calculator/README.md) | Python fundamentals | Calculations, validation, conditional logic |
 
-Each project has its own directory containing the source code and supporting documentation.
+Each project includes source code, execution instructions, example usage, technical context and documented limitations.
 
----
+## Technical skills
 
-## Technologies and Tools
+- **Python:** Variables, data types, operators, control flow, loops and collections.
+- **IT administration:** Network asset inventory, structured record management and IPv4 validation.
+- **Cybersecurity:** Educational password complexity evaluation and defensive authentication log analysis.
+- **Engineering:** Input validation, exception handling, file processing, Git and technical documentation.
 
-| Technology | Purpose |
-|---|---|
-| Python 3 | Primary programming language |
-| Visual Studio Code | Code editor and development environment |
-| Git | Version control |
-| GitHub | Source code hosting and project documentation |
+## Learning path
 
-Python's built-in modules and functionality are used wherever possible, with additional libraries introduced as required by individual projects.
+| Section | Topics | Practical projects |
+|---|---|---|
+| [01 – Python Fundamentals](01-python-fundamentals/README.md) | Tasks 1–4: print, variables, input, operators, conditionals | Finance Calculator, Password Security Auditor |
+| [02 – Python Logic and Data Structures](02-python-logic-and-data-structures/README.md) | Tasks 5–10: nested conditions, loops, Boolean logic, lists, tuples, dictionaries | Network Device Inventory, Network Log Analyser |
 
----
+## Getting started
 
-## Learning Objectives
+The projects use Python 3 and the standard library. Clone the repository:
 
-My main objectives throughout this repository are to:
+```bash
+git clone https://github.com/DominikMedecki/Python.git
+cd Python
+```
 
-- Develop a strong understanding of Python programming fundamentals.
-- Improve problem-solving and logical thinking.
-- Write clean, readable and maintainable code.
-- Apply programming concepts to practical IT scenarios.
-- Develop tools and applications relevant to networking and cybersecurity.
-- Build a foundation for more advanced Python development.
+Open the README of a featured project for project-specific run instructions.
 
----
+## Development roadmap
 
-## Future Learning
+- Functions and reusable code.
+- Exception handling and data validation.
+- File handling and persistence.
+- Modules, testing and object-oriented programming.
+- Automation and defensive cybersecurity projects.
 
-As I progress, this repository will expand to cover more advanced Python concepts and practical applications.
+## About the author
 
-Planned areas of study include:
+**Dominik Medecki** · [GitHub profile](https://github.com/DominikMedecki)
 
-- Functions and code reusability.
-- Exception handling and error management.
-- File handling and data persistence.
-- Modules and external libraries.
-- Object-oriented programming.
-- Automation and scripting.
-- Cybersecurity-focused Python projects.
-
----
-
-## About This Repository
-
-This is an actively developing learning portfolio. Exercises, documentation and projects will be updated as new concepts are introduced and existing knowledge is improved.
-
-The emphasis is on learning through practical implementation, understanding how code works and gradually developing the skills needed to build more complex applications.
-
-**Author:** Dominik Medecki
-
-**Repository:** [github.com/DominikMedecki/Python](https://github.com/DominikMedecki/Python)
+This portfolio records ongoing learning and the practical application of new skills through progressively more complex projects.
