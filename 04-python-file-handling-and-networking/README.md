@@ -17,3 +17,5 @@ This section will build on reusable functions by introducing file processing, st
 ## Practical projects
 
 - [Port Scanner v1.0 – offline inventory analyser](projects/01-port-scanner/README.md) — version 1.0 available.
+
+- [Password Strength Checker](projects/02-password-strength-checker/README.md) — existing Streamlit project consolidated into the portfolio; third-party modules and graphical interface.
