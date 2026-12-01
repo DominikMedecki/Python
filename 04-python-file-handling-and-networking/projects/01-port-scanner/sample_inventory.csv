@@ -1,0 +1,5 @@
+device,port,protocol,status,service
+lab-device-a,443,TCP,OPEN,HTTPS
+lab-device-a,80,TCP,CLOSED,HTTP
+lab-device-b,53,UDP,OPEN,DNS
+lab-device-b,22,TCP,FILTERED,SSH
