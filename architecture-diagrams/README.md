@@ -2,7 +2,7 @@
 
 [Back to portfolio](../README.md)
 
-These diagrams describe the structure and execution flow of the current command-line projects. All cybersecurity-related tools operate locally on fictional or previously recorded data.
+These diagrams describe the structure and execution flow of the current command-line projects. The command-line simulations and inventory utilities operate locally on fictional or previously recorded data. The Streamlit password checker has an optional external breach lookup.
 
 ## Personal Finance Calculator
 
@@ -86,6 +86,18 @@ flowchart TD
     C --> E["Aggregate by status and protocol"]
     E --> F["Inventory report"]
     D --> F
+```
+
+## Password Strength Checker
+
+[Project README](../04-python-file-handling-and-networking/projects/02-password-strength-checker/README.md)
+
+```mermaid
+flowchart TD
+    A["Streamlit interface"] --> B["Sample password assessment"]
+    A --> C["Password generation"]
+    B --> D["Strength estimate and feedback"]
+    C --> E["Generated password display"]
 ```
 
 ## Design principles
