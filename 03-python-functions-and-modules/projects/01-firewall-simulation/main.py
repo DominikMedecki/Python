@@ -2,31 +2,13 @@ import ipaddress
 
 protocols = ("TCP", "UDP")
 activity_logs = []
-rule_1 = {
-    "port": 443,
-    "protocol": "TCP",
-    "action": "ALLOW"
-}
-
-rule_2 = {
-    "port": 80,
-    "protocol": "TCP",
-    "action": "ALLOW"
-}
-
-rule_3 = {
-    "port": 23,
-    "protocol": "TCP",
-    "action": "DENY"
-}
-
-rule_4 = {
-    "port": 53,
-    "protocol": "UDP",
-    "action": "ALLOW"
-}
-
-firewall_rules = [rule_1, rule_2, rule_3, rule_4]
+# Rules can include source_cidr or destination_cidr, such as "192.0.2.0/24".
+firewall_rules = [
+    {"port": 443, "protocol": "TCP", "action": "ALLOW"},
+    {"port": 80, "protocol": "TCP", "action": "ALLOW"},
+    {"port": 23, "protocol": "TCP", "action": "DENY"},
+    {"port": 53, "protocol": "UDP", "action": "ALLOW"},
+]
 
 
 def main():
@@ -64,14 +46,25 @@ def display_firewall_rules():
     print("               Firewall Rules")
     print("====================================================")
     for rule in firewall_rules:
-        print(f"Port: {rule['port']}, Protocol: {rule['protocol']}, Action: {rule['action']}")
-
+        source = rule.get("source_cidr", "Any")
+        destination = rule.get("destination_cidr", "Any")
+        print(f"Port: {rule['port']}, Protocol: {rule['protocol']}, "
+              f"Source: {source}, Destination: {destination}, Action: {rule['action']}")
 
 def evaluate_traffic(traffic):
     for rule in firewall_rules:
-        if (rule['port'] == traffic['destination_port'] and
-                rule['protocol'] == traffic['protocol']):
-            return rule['action']
+        if (rule["port"] != traffic["destination_port"] or
+                rule["protocol"] != traffic["protocol"]):
+            continue
+        if ("source_cidr" in rule and
+                ipaddress.IPv4Address(traffic["source_ip"]) not in
+                ipaddress.IPv4Network(rule["source_cidr"])):
+            continue
+        if ("destination_cidr" in rule and
+                ipaddress.IPv4Address(traffic["destination_ip"]) not in
+                ipaddress.IPv4Network(rule["destination_cidr"])):
+            continue
+        return rule["action"]
     return "DENY"
 
 
