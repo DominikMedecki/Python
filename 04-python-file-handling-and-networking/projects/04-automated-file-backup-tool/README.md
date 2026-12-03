@@ -1,4 +1,4 @@
-# Automated File Backup Tool – Version 1.0
+# Automated File Backup Tool – Versions 1.0 and 2.0
 
 A Python command-line utility for creating local directory backups and viewing existing backup folders.
 
@@ -10,7 +10,7 @@ A Python command-line utility for creating local directory backups and viewing e
 
 Version 1.0 copies a selected source folder into a dedicated destination while preserving its structure. It stages the copy in a temporary directory, validates paths and records successful operations and file-operation errors.
 
-## Features
+## Version 1.0 features
 
 - Create and view local backups through a menu.
 - Reject blank paths, invalid sources and destinations inside the source.
@@ -118,10 +118,11 @@ Requires Python 3 and the standard library only.
 ```bash
 git clone https://github.com/DominikMedecki/Python.git
 cd Python/04-python-file-handling-and-networking/projects/04-automated-file-backup-tool
-python backup_v1.py
+python backup_v2.py
+# Run the original version with: python backup_v1.py
 ```
 
-Use sample files and a dedicated backup destination. Choose option 1 to create a backup or option 2 to list existing folders.
+Use sample files and a dedicated backup destination. Choose option 1 to create a backup, option 2 to list existing folders or option 3 in v2.0 to view saved history.
 
 ## Testing and development
 
@@ -160,15 +161,87 @@ Initial results: **11 passed, 3 failed.** Final developer-reported results: **14
 
 Tests were performed in a temporary directory and included a simulated copy failure to verify cleanup and retry behavior.
 
+## Version 2.0 – Backup management
+
+- Unique timestamped folder names allow repeated backups of the same source.
+- Recursive file and subdirectory counts, total size in bytes and elapsed time.
+- Persistent JSON backup history and detailed logging.
+- History saves use a staged JSON file and replacement to preserve previously saved data if writing fails.
+
+### New techniques
+
+| Technique | Purpose |
+|---|---|
+| `strftime("%Y-%m-%d_%H-%M-%S-%f")` | Generate timestamped names with microsecond precision |
+| `Path.rglob("*")` | Recursively enumerate backup contents |
+| `stat().st_size` | Read file size in bytes |
+| Tuple unpacking | Receive file count, directory count and size from a function |
+| `time.perf_counter()` | Measure elapsed time |
+| `json.load()` and `json.dump()` | Read and write persistent history |
+| `Path.replace()` | Publish the staged JSON history |
+
+### Example backup summary
+
+```text
+=============== BACKUP SUMMARY ===============
+Files copied: 3
+Subdirectories copied: 2
+Total size: 1.50 MiB
+Execution time: 0.02 seconds
+================================================
+```
+
+### Version 2.0 functional testing
+
+| ID | Observed result | Initial result |
+|---|---|---|
+| T15 | Two unique timestamped folders created | Pass |
+| T16 | Counted three files | Pass |
+| T17 | Counted two nested subdirectories | Pass |
+| T18 | Recorded 1,572,867 bytes and displayed 1.50 MiB | Pass |
+| T19 | Empty folder reported zero files and bytes | Pass |
+| T20 | Displayed 0.02 seconds consistent with saved elapsed time | Pass |
+| T21 | First backup created JSON history with one record | Pass |
+| T22 | Second backup appended a record | Pass |
+| T23 | Fresh run displayed both earlier backups | Pass |
+| T24 | Missing history returned silently to the menu | Fail |
+| T25 | Invalid JSON produced an error and normal exit | Pass |
+| T26 | Simulated copy failure preserved existing history | Pass |
+
+### Defect resolution and retesting
+
+T24 revealed that the history viewer needed explicit handling for a missing file.
+
+```python
+if not history_file.exists():
+    print("No backup history found.")
+    return
+```
+
+T24 passed on retest, and T23 also passed after restarting with an existing history file.
+
+### Regression testing
+
+The reconstructed v2.0 release was checked in an isolated temporary directory with scripted inputs and a simulated copy failure. All 14 original test scenarios passed, including T07 adapted to verify a second timestamped folder while preserving the original backup. Additional scripted checks covered T15–T26, including the history viewer, statistics, missing/corrupt JSON and simulated failure.
+
+| Testing phase | Passed | Failed |
+|---|---:|---:|
+| Version 1.0 initial | 11 | 3 |
+| Version 1.0 final | 14 | 0 |
+| Version 2.0 initial | 11 | 1 |
+| Version 2.0 final | 12 | 0 |
+| Version 2.0 regression checks | 14 | 0 |
+
 ## Limitations and future improvements
 
 - Version 1.0 uses the original source folder name and supports one backup per source name per destination.
 - The listing includes ordinary directories in the destination and displays filesystem modification time rather than a dedicated backup creation date.
 - Simultaneous backup processes are not supported. Symlinks may point outside the backup and linked contents are not necessarily copied.
-- Version 2.0 will introduce timestamped backup names, file counts, backup sizes and execution timing.
+- The history file and log are stored in the working directory. History records describe successful copies and can remain after a backup folder is moved or deleted.
+- Consider adding backup verification and restoration in a future version.
 
 ---
 
 **Author:** Dominik Medecki  
-**Status:** Version 1.0 complete  
-[Source code](backup_v1.py)
+**Status:** Version 2.0 complete  
+[Version 1.0 source](backup_v1.py) · [Version 2.0 source](backup_v2.py)
