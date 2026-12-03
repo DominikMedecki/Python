@@ -13,8 +13,9 @@ I am Dominik Medecki. With a background in Computer Science for Game Development
 | [Network Log Analyser](02-python-logic-and-data-structures/projects/02-network-log-analyser/README.md) | Cybersecurity / SOC | Authentication log analysis, file handling, reporting |
 | [Network Device Inventory](02-python-logic-and-data-structures/projects/01-network-device-inventory/README.md) | IT support / network administration | Asset records, IPv4 validation, data structures |
 | [Password Strength Checker](04-python-file-handling-and-networking/projects/02-password-strength-checker/README.md) | Cybersecurity education | Streamlit, third-party modules and secure password generation |
-
-The seven featured projects showcase the most relevant and developed work. Earlier projects are available through the learning path below.
+| [Password Security Auditor](01-python-fundamentals/projects/02-password-security-auditor/README.md) | Cybersecurity fundamentals | Password complexity, string processing, Boolean logic |
+| [Port Inventory Analyser](04-python-file-handling-and-networking/projects/01-port-scanner/README.md) | Networking fundamentals | CSV inventory validation and reporting |
+| [Personal Finance Calculator](01-python-fundamentals/projects/01-personal-finance-calculator/README.md) | Python fundamentals | Calculations, validation, conditional logic |
 
 Each project includes source code, execution instructions, example usage, technical context and documented limitations.
 
@@ -32,7 +33,9 @@ Each project includes source code, execution instructions, example usage, techni
 | [01 – Python Fundamentals](01-python-fundamentals/README.md) | Tasks 1–4: print, variables, input, operators, conditionals | Finance Calculator, Password Security Auditor |
 | [02 – Python Logic and Data Structures](02-python-logic-and-data-structures/README.md) | Tasks 5–10: nested conditions, loops, Boolean logic, lists, tuples, dictionaries | Network Device Inventory, Network Log Analyser |
 | [03 – Python Functions and Modules](03-python-functions-and-modules/README.md) | Functions, parameters, return values, scope and validation loops | [Firewall Simulation](03-python-functions-and-modules/projects/01-firewall-simulation/README.md) |
-| [04 – Python File Handling and Networking](04-python-file-handling-and-networking/README.md) | Text files, structured data and reporting 
+| [04 – Python File Handling and Networking](04-python-file-handling-and-networking/README.md) | Text files, structured data and reporting | [Port Inventory Analyser](04-python-file-handling-and-networking/projects/01-port-scanner/README.md), [Password Strength Checker](04-python-file-handling-and-networking/projects/02-password-strength-checker/README.md), [IT Helpdesk Ticket System](04-python-file-handling-and-networking/projects/03-it-helpdesk-ticket-system/README.md), [Automated File Backup Tool](04-python-file-handling-and-networking/projects/04-automated-file-backup-tool/README.md) |
+| [05 – Object-Oriented Programming](05-object-oriented-programming/README.md) | Classes, constructors, methods and object interaction | [Dungeon Crawler](05-object-oriented-programming/projects/01-dungeon-crawler/README.md) |
+
 ## Getting started
 
 The command-line projects use Python 3 and the standard library. The Streamlit password checker has its own dependency requirements. Clone the repository:
