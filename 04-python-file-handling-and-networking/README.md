@@ -22,4 +22,4 @@ This section will build on reusable functions by introducing file processing, st
 
 - [IT Helpdesk Ticket System v2.0](projects/03-it-helpdesk-ticket-system/README.md) — CRUD, JSON persistence and documented functional testing.
 
-- [Automated File Backup Tool v1.0](projects/04-automated-file-backup-tool/README.md) — directory copying, temporary staging, logging and documented functional testing.
+- [Automated File Backup Tool v2.0](projects/04-automated-file-backup-tool/README.md) — timestamped backups, statistics, JSON history and regression testing.
