@@ -1,3 +1,4 @@
 backup.log
 __pycache__/
 .backup-*/
+backup_history.json
