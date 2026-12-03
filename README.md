@@ -62,7 +62,7 @@ Explore [architecture diagrams](architecture-diagrams/README.md) for the existin
 | Password Strength Checker | Streamlit and third-party libraries | Migrated; interactive verification pending |
 | IT System Diagnostics Tool | Standard-library modules, system information | Planned |
 | IT Helpdesk Ticket System | JSON and persistence, CRUD, functional testing | Complete (v2.0) |
-| Automated File Backup Tool | File management, logging and automation | Complete (v1.0) |
+| Automated File Backup Tool | File management, logging, JSON history and automation | Complete (v2.0) |
 | Equipment Inventory Manager | Classes and objects | Planned |
 | File Integrity Monitor | Local file hashing and defensive verification | Planned |
 | System Health Report Generator | Modular reporting and testing | Planned |
