@@ -21,3 +21,5 @@ This section will build on reusable functions by introducing file processing, st
 - [Password Strength Checker](projects/02-password-strength-checker/README.md) — existing Streamlit project consolidated into the portfolio; third-party modules and graphical interface.
 
 - [IT Helpdesk Ticket System v2.0](projects/03-it-helpdesk-ticket-system/README.md) — CRUD, JSON persistence and documented functional testing.
+
+- [Automated File Backup Tool v1.0](projects/04-automated-file-backup-tool/README.md) — directory copying, temporary staging, logging and documented functional testing.
