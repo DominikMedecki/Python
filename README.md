@@ -6,6 +6,7 @@ I am Dominik Medecki. With a background in Computer Science for Game Development
 
 | Project | Application area | Technical skills |
 |---|---|---|
+| [Automated File Backup Tool](04-python-file-handling-and-networking/projects/04-automated-file-backup-tool/README.md) | IT support / automation | File management, temporary directories, logging and functional testing |
 | [IT Helpdesk Ticket System](04-python-file-handling-and-networking/projects/03-it-helpdesk-ticket-system/README.md) | IT support | CRUD, reusable functions, JSON persistence and functional testing |
 | [Firewall Simulation](03-python-functions-and-modules/projects/01-firewall-simulation/README.md) | Cybersecurity / networking fundamentals | Reusable functions, simulated policy decisions, activity reporting |
 | [Network Log Analyser](02-python-logic-and-data-structures/projects/02-network-log-analyser/README.md) | Cybersecurity / SOC | Authentication log analysis, file handling, reporting |
@@ -31,7 +32,7 @@ Each project includes source code, execution instructions, example usage, techni
 | [01 – Python Fundamentals](01-python-fundamentals/README.md) | Tasks 1–4: print, variables, input, operators, conditionals | Finance Calculator, Password Security Auditor |
 | [02 – Python Logic and Data Structures](02-python-logic-and-data-structures/README.md) | Tasks 5–10: nested conditions, loops, Boolean logic, lists, tuples, dictionaries | Network Device Inventory, Network Log Analyser |
 | [03 – Python Functions and Modules](03-python-functions-and-modules/README.md) | Functions, parameters, return values, scope and validation loops | [Firewall Simulation](03-python-functions-and-modules/projects/01-firewall-simulation/README.md) |
-| [04 – Python File Handling and Networking](04-python-file-handling-and-networking/README.md) | Text files, structured data and reporting | [Port Inventory Analyser](04-python-file-handling-and-networking/projects/01-port-scanner/README.md), [Password Strength Checker](04-python-file-handling-and-networking/projects/02-password-strength-checker/README.md), [IT Helpdesk Ticket System](04-python-file-handling-and-networking/projects/03-it-helpdesk-ticket-system/README.md) |
+| [04 – Python File Handling and Networking](04-python-file-handling-and-networking/README.md) | Text files, structured data and reporting | [Port Inventory Analyser](04-python-file-handling-and-networking/projects/01-port-scanner/README.md), [Password Strength Checker](04-python-file-handling-and-networking/projects/02-password-strength-checker/README.md), [IT Helpdesk Ticket System](04-python-file-handling-and-networking/projects/03-it-helpdesk-ticket-system/README.md), [Automated File Backup Tool](04-python-file-handling-and-networking/projects/04-automated-file-backup-tool/README.md) |
 
 ## Getting started
 
@@ -61,7 +62,7 @@ Explore [architecture diagrams](architecture-diagrams/README.md) for the existin
 | Password Strength Checker | Streamlit and third-party libraries | Migrated; interactive verification pending |
 | IT System Diagnostics Tool | Standard-library modules, system information | Planned |
 | IT Helpdesk Ticket System | JSON and persistence, CRUD, functional testing | Complete (v2.0) |
-| Automated File Backup Tool | File management and automation | Planned |
+| Automated File Backup Tool | File management, logging and automation | Complete (v1.0) |
 | Equipment Inventory Manager | Classes and objects | Planned |
 | File Integrity Monitor | Local file hashing and defensive verification | Planned |
 | System Health Report Generator | Modular reporting and testing | Planned |
