@@ -6,7 +6,7 @@ I am Dominik Medecki. With a background in Computer Science for Game Development
 
 | Project | Application area | Technical skills |
 |---|---|---|
-| [Dungeon Crawler](05-object-oriented-programming/projects/01-dungeon-crawler/README.md) | Game development | Object-oriented programming, game state, random encounters and functional testing |
+| [Dungeon Crawler](05-object-oriented-programming/projects/01-dungeon-crawler/README.md) | Game development | Pygame, object-oriented programming, game state, collision detection and functional testing |
 | [Automated File Backup Tool](04-python-file-handling-and-networking/projects/04-automated-file-backup-tool/README.md) | IT support / automation | File management, temporary directories, logging and functional testing |
 | [IT Helpdesk Ticket System](04-python-file-handling-and-networking/projects/03-it-helpdesk-ticket-system/README.md) | IT support | CRUD, reusable functions, JSON persistence and functional testing |
 | [Firewall Simulation](03-python-functions-and-modules/projects/01-firewall-simulation/README.md) | Cybersecurity / networking fundamentals | Reusable functions, simulated policy decisions, activity reporting |
@@ -38,7 +38,7 @@ Each project includes source code, execution instructions, example usage, techni
 
 ## Getting started
 
-The command-line projects use Python 3 and the standard library. The Streamlit password checker has its own dependency requirements. Clone the repository:
+The command-line projects use Python 3 and the standard library. The Streamlit password checker and graphical Dungeon Crawler have their own dependency requirements. Clone the repository:
 
 ```bash
 git clone https://github.com/DominikMedecki/Python.git
@@ -65,7 +65,7 @@ Explore [architecture diagrams](architecture-diagrams/README.md) for the existin
 | IT System Diagnostics Tool | Standard-library modules, system information | Planned |
 | IT Helpdesk Ticket System | JSON and persistence, CRUD, functional testing | Complete (v2.0) |
 | Automated File Backup Tool | File management, logging, JSON history and automation | Complete (v2.0) |
-| Dungeon Crawler | Classes, objects, randomisation and functional testing | Complete (v1.0) |
+| Dungeon Crawler | Pygame, classes, game state and functional testing | Complete (v2.0) |
 | Equipment Inventory Manager | Classes and objects | Planned |
 | File Integrity Monitor | Local file hashing and defensive verification | Planned |
 | System Health Report Generator | Modular reporting and testing | Planned |

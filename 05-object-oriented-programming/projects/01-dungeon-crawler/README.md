@@ -1,10 +1,12 @@
-# Dungeon Crawler – Version 1.0
+# Dungeon Crawler – Versions 1.0 and 2.0
 
 A text-based fantasy adventure developed to practise object-oriented programming in Python.
 
 [Back to learning section](../../README.md) · [Portfolio home](../../../README.md)
 
-## Overview
+## Version 1.0 – Text-based edition
+
+### Overview
 
 Explore five rooms with a 70% chance of encountering an enemy in each room. Choose actions during turn-based encounters and manage limited healing potions. The game ends when all rooms have been explored or the player's health reaches zero.
 
@@ -96,6 +98,91 @@ Result: Victory
 
 Initial developer-reported tests: **9/12 passed**. Final developer-reported results: **12/12 passed**. The reconstructed release also passed 12 scripted checks using controlled inputs and encounter outcomes.
 
+## Version 2.0 – Graphical edition
+
+A playable single-room 2D dungeon using Pygame Community Edition. The player explores a textured arena, navigates walls, manages health and potions, and clears three fantasy enemies.
+
+### Controls
+
+| Key | Action |
+|---|---|
+| W / A / S / D | Move |
+| Space | Attack a nearby enemy |
+| I | Use a health potion |
+| Window close button | Exit |
+
+### Run version 2.0
+
+From the project directory:
+
+```bash
+python -m pip install -r requirements.txt
+python dungeon_v2.py
+```
+
+[Source code](dungeon_v2.py) · [Dependencies](requirements.txt)
+
+### Features and technical concepts
+
+| Feature | Python / Pygame technique |
+|---|---|
+| Game window and update loop | Display surface, event queue, 60 FPS clock |
+| Player and enemy objects | Classes, instance attributes and methods |
+| Pixel-art sprites and textured tiles | Image loading, scaling, blitting, clipping |
+| Movement and walls | Independent axis collision checks |
+| Enemy behaviour | Vector distance, detection radius and movement |
+| Combat | Range checks, health limits and per-instance cooldowns |
+| Health and potion HUD | Rectangle drawing and font rendering |
+| Visual feedback | Timed golden attack ring |
+| End screens | Playing, victory and game-over state |
+
+The four included PNG assets were prepared from the AI-generated original dungeon art sheet.
+
+### Game loop
+
+```mermaid
+flowchart TD
+    A["Process input"] --> B["Update movement and combat"]
+    B --> C{"Game state"}
+    C -->|Playing| D["Render dungeon and HUD"]
+    C -->|End| E["Render result screen"]
+    D --> F["Update display"]
+    E --> F
+    F --> A
+```
+
+### Functional testing (v2.0)
+
+Developer-reported headless tests and simulated input checks completed with **21/21 passes**.
+
+| ID | Test | Observed behaviour | Result |
+|---|---|---|---|
+| T01 | Launch | 800 × 600 display and textures initialised | Pass (headless) |
+| T02 | WASD | All four directions worked | Pass |
+| T03 | Boundaries | Stopped at the right edge | Pass |
+| T04 | Player wall collision | Wall blocked movement | Pass |
+| T05 | Spawn | Three enemies spawned | Pass |
+| T06 | Detection | Followed at 200 px, idle at 201 px | Pass |
+| T07 | Enemy wall collision | Wall blocked movement | Pass |
+| T08 | Player attack | Enemy lost 15 health | Pass |
+| T09 | Attack range | Hit at 50 px, miss at 51 px | Pass |
+| T10 | Player cooldown | Blocked at 499 ms, allowed at 500 ms | Pass |
+| T11 | Enemy attack | Player lost 8 health | Pass |
+| T12 | Enemy cooldown | Independent timers, blocked at 999 ms, allowed at 1,000 ms | Pass |
+| T13 | Heal | Restored 30 HP and consumed one potion | Pass |
+| T14 | Full health | Potion preserved | Pass |
+| T15 | No potions | Health unchanged | Pass |
+| T16 | Enemy removal | Enemy removed and HUD count reached zero | Pass |
+| T17 | Attack effect | Visible at 149 ms, gone at 150 ms | Pass |
+| T18 | Victory | VICTORY displayed after last enemy defeated | Pass |
+| T19 | Defeat | GAME OVER displayed at zero health | Pass |
+| T20 | End states | Movement, attacks and healing stopped | Pass |
+| T21 | Quit | Simulated QUIT ended loop | Pass (headless) |
+
+### Development and limitations
+
+During development, correcting event-loop indentation, missing collision methods, attribute references and HUD rendering order resolved issues encountered when integrating graphical features. Movement uses direct pursuit and axis-aligned wall collisions. The current version has one room and no restart or save system.
+
 ## Future improvements
 
 - Inventory and equipment.
@@ -105,5 +192,5 @@ Initial developer-reported tests: **9/12 passed**. Final developer-reported resu
 ---
 
 **Author:** Dominik Medecki  
-**Status:** Version 1.0 complete  
-[Source code](dungeon_v1.py)
+**Status:** Version 2.0 complete  
+[Version 1.0](dungeon_v1.py) · [Version 2.0](dungeon_v2.py)

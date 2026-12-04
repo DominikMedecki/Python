@@ -11,4 +11,4 @@
 
 ## Practical projects
 
-- [Dungeon Crawler v1.0](projects/01-dungeon-crawler/README.md) — a text-based game demonstrating classes, methods, randomisation and functional testing.
+- [Dungeon Crawler v2.0](projects/01-dungeon-crawler/README.md) — a graphical and text-based game demonstrating classes, Pygame, event handling and functional testing.
