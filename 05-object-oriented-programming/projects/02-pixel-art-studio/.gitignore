@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+.studio-settings.json
+.studio-recovery.json
+.studio-*.json.tmp
+*.pixel.tmp
