@@ -10,6 +10,7 @@ I am Dominik Medecki. With a background in Computer Science for Game Development
 | [Dungeon Crawler Expanded V2](05-object-oriented-programming/projects/01-dungeon-crawler/expanded-v2/README.md) | Game development | Pygame, seeded room generation, combat, skill trees and JSON saves |
 | [Jiu-Jitsu Round Timer](05-object-oriented-programming/projects/03-jiu-jitsu-round-timer/README.md) | Training and workout planning | Tkinter, timer state, JSON presets, sound cues and automated tests |
 | [Automated File Backup Tool](04-python-file-handling-and-networking/projects/04-automated-file-backup-tool/README.md) | IT support / automation | File management, temporary directories, logging and functional testing |
+| [File Integrity Monitor](04-python-file-handling-and-networking/projects/05-file-integrity-monitor/README.md) | Defensive cybersecurity | SHA-256 baselines, scan history, scheduled alerts and Tkinter |
 | [IT Helpdesk Ticket System](04-python-file-handling-and-networking/projects/03-it-helpdesk-ticket-system/README.md) | IT support | CRUD, reusable functions, JSON persistence and functional testing |
 | [Firewall Simulation](03-python-functions-and-modules/projects/01-firewall-simulation/README.md) | Cybersecurity / networking fundamentals | Reusable functions, simulated policy decisions, activity reporting |
 | [Network Log Analyser](02-python-logic-and-data-structures/projects/02-network-log-analyser/README.md) | Cybersecurity / SOC | Authentication log analysis, file handling, reporting |
@@ -35,7 +36,7 @@ Each project includes source code, execution instructions, example usage, techni
 | [01 – Python Fundamentals](01-python-fundamentals/README.md) | Tasks 1–4: print, variables, input, operators, conditionals | Finance Calculator, Password Security Auditor |
 | [02 – Python Logic and Data Structures](02-python-logic-and-data-structures/README.md) | Tasks 5–10: nested conditions, loops, Boolean logic, lists, tuples, dictionaries | Network Device Inventory, Network Log Analyser |
 | [03 – Python Functions and Modules](03-python-functions-and-modules/README.md) | Functions, parameters, return values, scope and validation loops | [Firewall Simulation](03-python-functions-and-modules/projects/01-firewall-simulation/README.md), [IT Ticket Priority Checker](03-python-functions-and-modules/projects/02-it-ticket-priority-checker/main.py) |
-| [04 – Python File Handling and Networking](04-python-file-handling-and-networking/README.md) | Text files, structured data and reporting | [Port Inventory Analyser](04-python-file-handling-and-networking/projects/01-port-scanner/README.md), [Password Strength Checker](04-python-file-handling-and-networking/projects/02-password-strength-checker/README.md), [IT Helpdesk Ticket System](04-python-file-handling-and-networking/projects/03-it-helpdesk-ticket-system/README.md), [Automated File Backup Tool](04-python-file-handling-and-networking/projects/04-automated-file-backup-tool/README.md) |
+| [04 – Python File Handling and Networking](04-python-file-handling-and-networking/README.md) | Text files, structured data and reporting | [Port Inventory Analyser](04-python-file-handling-and-networking/projects/01-port-scanner/README.md), [Password Strength Checker](04-python-file-handling-and-networking/projects/02-password-strength-checker/README.md), [IT Helpdesk Ticket System](04-python-file-handling-and-networking/projects/03-it-helpdesk-ticket-system/README.md), [Automated File Backup Tool](04-python-file-handling-and-networking/projects/04-automated-file-backup-tool/README.md), [File Integrity Monitor](04-python-file-handling-and-networking/projects/05-file-integrity-monitor/README.md) |
 | [05 – Object-Oriented Programming](05-object-oriented-programming/README.md) | Classes, constructors, methods and object interaction | [Dungeon Crawler Expanded V2](05-object-oriented-programming/projects/01-dungeon-crawler/expanded-v2/README.md), [Pixel Art Studio](05-object-oriented-programming/projects/02-pixel-art-studio/README.md), [Jiu-Jitsu Round Timer](05-object-oriented-programming/projects/03-jiu-jitsu-round-timer/README.md) |
 
 ## Getting started
@@ -72,7 +73,7 @@ Explore [architecture diagrams](architecture-diagrams/README.md) for the existin
 | Pixel Art Studio | Event handling, sprite animation and automated tests | Complete |
 | Dungeon Crawler | Pygame, room generation, skill trees and JSON saves | Expanded V2 |
 | Equipment Inventory Manager | Classes and objects | Planned |
-| File Integrity Monitor | Local file hashing and defensive verification | Planned |
+| File Integrity Monitor | Baseline comparison, scheduled alerts and snapshot approval | Complete (v4.0) |
 | System Health Report Generator | Modular reporting and testing | Planned |
 
 Future projects will be developed incrementally, documented and tested as each new technique is learned.
