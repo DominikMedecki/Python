@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<article>
+<h1>Delete “{{ note.title }}”?</h1>
+<p>This permanently deletes the note.</p>
+<form method="post" class="row">
+<button name="action" value="cancel">Cancel</button>
+<button class="danger" name="action" value="confirm">Confirm deletion</button>
+</form>
+</article>
+{% endblock %}

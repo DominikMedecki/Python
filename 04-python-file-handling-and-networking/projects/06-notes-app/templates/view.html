@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+<a href="/">← All notes</a>
+{% if request.args.get('saved') %}<p role="status">Note saved.</p>{% endif %}
+<article>
+<h1>{{ note.title }}</h1>
+<small>Created {{ note.created[:19]|replace('T',' ') }} UTC · Edited {{ note.edited[:19]|replace('T',' ') }} UTC</small>
+<p>{{ note.tags }}</p>
+{% if rendered is not none %}
+<div class="prose">{{ rendered|safe }}</div>
+{% else %}
+<div class="plain">{{ note.body }}</div>
+{% endif %}
+<div class="row">
+<a class="button" href="/notes/{{ note.id }}/edit">Edit note</a>
+<a href="/notes/{{ note.id }}/export">Export as .md</a>
+<a class="danger" href="/notes/{{ note.id }}/delete">Delete</a>
+</div>
+</article>
+{% endblock %}

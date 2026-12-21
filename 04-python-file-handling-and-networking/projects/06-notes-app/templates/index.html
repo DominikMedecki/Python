@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>My notes</h1>
+<form class="filters">
+<label>Search<input type="search" name="q" value="{{ query }}" placeholder="Search title or body"></label>
+<label>Tag<select name="tag"><option value="">All tags</option>
+{% for tag in tags %}<option {% if tag.casefold() == selected.casefold() %}selected{% endif %}>{{ tag }}</option>{% endfor %}
+</select></label>
+<button>Search</button><a href="/">Clear filters</a>
+</form>
+{% for note in notes %}
+<article>
+  <div class="row">
+  <h2><a href="/notes/{{ note.id }}">{{ note.title }}</a></h2>
+  <form method="post" action="{{ url_for('pin', note_id=note.id, q=query, tag=selected) }}">
+    <button class="pin">{{ '★ Unpin' if note.pinned else '☆ Pin' }}</button>
+  </form></div>
+  {% if note.tags %}<span>{{ note.tags }}</span>{% endif %}
+  <p>{{ note.body|truncate(150) }}</p>
+  <small>Edited {{ note.edited[:16]|replace('T',' ') }} UTC</small>
+</article>
+{% else %}
+<article>{% if query or selected %}No matches. <a href="/">Clear filters</a>{% else %}No notes yet. <a href="/new">Create your first note</a>{% endif %}</article>
+{% endfor %}
+{% endblock %}

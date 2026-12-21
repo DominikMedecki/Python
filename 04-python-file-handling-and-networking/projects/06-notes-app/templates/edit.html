@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+<form method="post">
+<div class="row"><h1>{{ 'New note' if request.path == '/new' else 'Edit note' }}</h1>
+<button>Save note</button></div>
+{% if error %}<p role="alert">{{ error }}</p>{% endif %}
+<label>Title<input name="title" value="{{ note.title }}" required></label>
+<label>Tags (comma-separated)<input name="tags" value="{{ note.tags }}"></label>
+{% if request.path != '/new' %}
+{% if not use_markdown %}
+<label><input type="checkbox" name="convert"> Convert this plain-text note to Markdown on save</label>
+{% elif error %}
+<input type="hidden" name="convert">
+{% endif %}
+{% endif %}
+<div class="split">
+<label>Body<textarea id="body" name="body">
+{{ note.body }}</textarea></label>
+<section>Preview<div class="prose" id="preview"></div></section>
+</div>
+<script src="/static/preview.js" defer></script>
+<a href="/">Cancel</a>
+</form>
+{% endblock %}
