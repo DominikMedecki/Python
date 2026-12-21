@@ -2,9 +2,9 @@
 
 A top-down fantasy dungeon crawler built with Python and Pygame Community Edition. Start in the grotto, explore a generated floor, find the golden key, and unlock the exit to descend to the next floor.
 
-![Gameplay in a generated dungeon room](game-preview.png)
+![Gameplay in a generated dungeon room](dungeon-gameplay.webp)
 
-[Main menu](menu-preview.png) · [Dungeon entrance](entrance-preview.png) · [Skill tree](skills-preview.png)
+[Dungeon entrance](dungeon-entrance.webp) · [Skill tree](skill-tree.webp) · [Video options](video-options.webp)
 
 ## Run the game
 
