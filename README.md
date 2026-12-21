@@ -7,7 +7,7 @@ I am Dominik Medecki. With a background in Computer Science for Game Development
 | Project | Application area | Technical skills |
 |---|---|---|
 | [Pixel Art Studio](05-object-oriented-programming/projects/02-pixel-art-studio/README.md) | Sprite editing and animation | Tkinter, Pygame, flood fill, compositing and JSON persistence |
-| [Dungeon Crawler](05-object-oriented-programming/projects/01-dungeon-crawler/README.md) | Game development | Pygame, object-oriented programming, game state, collision detection and functional testing |
+| [Dungeon Crawler](05-object-oriented-programming/projects/01-dungeon-crawler/expanded-v2/README.md) | Game development | Pygame, seeded room generation, combat, skill trees and JSON saves |
 | [Automated File Backup Tool](04-python-file-handling-and-networking/projects/04-automated-file-backup-tool/README.md) | IT support / automation | File management, temporary directories, logging and functional testing |
 | [IT Helpdesk Ticket System](04-python-file-handling-and-networking/projects/03-it-helpdesk-ticket-system/README.md) | IT support | CRUD, reusable functions, JSON persistence and functional testing |
 | [Firewall Simulation](03-python-functions-and-modules/projects/01-firewall-simulation/README.md) | Cybersecurity / networking fundamentals | Reusable functions, simulated policy decisions, activity reporting |
@@ -67,7 +67,7 @@ Explore [architecture diagrams](architecture-diagrams/README.md) for the existin
 | IT Helpdesk Ticket System | JSON and persistence, CRUD, functional testing | Complete (v2.0) |
 | Automated File Backup Tool | File management, logging, JSON history and automation | Complete (v2.0) |
 | Pixel Art Studio | Event handling, sprite animation and automated tests | Complete |
-| Dungeon Crawler | Pygame, classes, game state and functional testing | Complete (v2.0) |
+| Dungeon Crawler | Pygame, room generation, skill trees and JSON saves | Expanded V2 |
 | Equipment Inventory Manager | Classes and objects | Planned |
 | File Integrity Monitor | Local file hashing and defensive verification | Planned |
 | System Health Report Generator | Modular reporting and testing | Planned |

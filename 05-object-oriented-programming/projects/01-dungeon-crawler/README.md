@@ -4,6 +4,10 @@ A text-based fantasy adventure developed to practise object-oriented programming
 
 [Back to learning section](../../README.md) · [Portfolio home](../../../README.md)
 
+## Expanded graphical edition
+
+The latest build adds seeded multi-room floors, skill trees, and local saves. [Play Expanded V2](expanded-v2/README.md).
+
 ## Version 1.0 – Text-based edition
 
 ### Overview
@@ -181,7 +185,7 @@ Developer-reported headless tests and simulated input checks completed with **21
 
 ### Development and limitations
 
-During development, correcting event-loop indentation, missing collision methods, attribute references and HUD rendering order resolved issues encountered when integrating graphical features. Movement uses direct pursuit and axis-aligned wall collisions. The current version has one room and no restart or save system.
+During development, correcting event-loop indentation, missing collision methods, attribute references and HUD rendering order resolved issues encountered when integrating graphical features. Movement uses direct pursuit and axis-aligned wall collisions. The original graphical release has one room and has no restart or save system.
 
 ## Future improvements
 
