@@ -1,13 +1,14 @@
 # Python Portfolio – IT & Cybersecurity
 
-I am Dominik Medecki. With a background in Computer Science for Game Development, I am developing practical Python skills for IT support, network administration and cybersecurity. This portfolio documents my learning through hands-on exercises and command-line applications.
+I am Dominik Medecki. With a background in Computer Science for Game Development, I am developing practical Python skills for IT support, network administration and cybersecurity. This portfolio documents my learning through hands-on exercises, command-line tools, desktop apps and games.
 
 ## Featured projects
 
 | Project | Application area | Technical skills |
 |---|---|---|
 | [Pixel Art Studio](05-object-oriented-programming/projects/02-pixel-art-studio/README.md) | Sprite editing and animation | Tkinter, Pygame, flood fill, compositing and JSON persistence |
-| [Dungeon Crawler](05-object-oriented-programming/projects/01-dungeon-crawler/expanded-v2/README.md) | Game development | Pygame, seeded room generation, combat, skill trees and JSON saves |
+| [Dungeon Crawler Expanded V2](05-object-oriented-programming/projects/01-dungeon-crawler/expanded-v2/README.md) | Game development | Pygame, seeded room generation, combat, skill trees and JSON saves |
+| [Jiu-Jitsu Round Timer](05-object-oriented-programming/projects/03-jiu-jitsu-round-timer/README.md) | Training and workout planning | Tkinter, timer state, JSON presets, sound cues and automated tests |
 | [Automated File Backup Tool](04-python-file-handling-and-networking/projects/04-automated-file-backup-tool/README.md) | IT support / automation | File management, temporary directories, logging and functional testing |
 | [IT Helpdesk Ticket System](04-python-file-handling-and-networking/projects/03-it-helpdesk-ticket-system/README.md) | IT support | CRUD, reusable functions, JSON persistence and functional testing |
 | [Firewall Simulation](03-python-functions-and-modules/projects/01-firewall-simulation/README.md) | Cybersecurity / networking fundamentals | Reusable functions, simulated policy decisions, activity reporting |
@@ -33,9 +34,9 @@ Each project includes source code, execution instructions, example usage, techni
 |---|---|---|
 | [01 – Python Fundamentals](01-python-fundamentals/README.md) | Tasks 1–4: print, variables, input, operators, conditionals | Finance Calculator, Password Security Auditor |
 | [02 – Python Logic and Data Structures](02-python-logic-and-data-structures/README.md) | Tasks 5–10: nested conditions, loops, Boolean logic, lists, tuples, dictionaries | Network Device Inventory, Network Log Analyser |
-| [03 – Python Functions and Modules](03-python-functions-and-modules/README.md) | Functions, parameters, return values, scope and validation loops | [Firewall Simulation](03-python-functions-and-modules/projects/01-firewall-simulation/README.md) |
+| [03 – Python Functions and Modules](03-python-functions-and-modules/README.md) | Functions, parameters, return values, scope and validation loops | [Firewall Simulation](03-python-functions-and-modules/projects/01-firewall-simulation/README.md), [IT Ticket Priority Checker](03-python-functions-and-modules/projects/02-it-ticket-priority-checker/main.py) |
 | [04 – Python File Handling and Networking](04-python-file-handling-and-networking/README.md) | Text files, structured data and reporting | [Port Inventory Analyser](04-python-file-handling-and-networking/projects/01-port-scanner/README.md), [Password Strength Checker](04-python-file-handling-and-networking/projects/02-password-strength-checker/README.md), [IT Helpdesk Ticket System](04-python-file-handling-and-networking/projects/03-it-helpdesk-ticket-system/README.md), [Automated File Backup Tool](04-python-file-handling-and-networking/projects/04-automated-file-backup-tool/README.md) |
-| [05 – Object-Oriented Programming](05-object-oriented-programming/README.md) | Classes, constructors, methods and object interaction | [Dungeon Crawler](05-object-oriented-programming/projects/01-dungeon-crawler/README.md), [Pixel Art Studio](05-object-oriented-programming/projects/02-pixel-art-studio/README.md), [Jiu-Jitsu Round Timer](05-object-oriented-programming/projects/03-jiu-jitsu-round-timer/README.md) |
+| [05 – Object-Oriented Programming](05-object-oriented-programming/README.md) | Classes, constructors, methods and object interaction | [Dungeon Crawler Expanded V2](05-object-oriented-programming/projects/01-dungeon-crawler/expanded-v2/README.md), [Pixel Art Studio](05-object-oriented-programming/projects/02-pixel-art-studio/README.md), [Jiu-Jitsu Round Timer](05-object-oriented-programming/projects/03-jiu-jitsu-round-timer/README.md) |
 
 ## Getting started
 
@@ -46,7 +47,7 @@ git clone https://github.com/DominikMedecki/Python.git
 cd Python
 ```
 
-Open the README of a featured project for project-specific run instructions.
+Open a featured project’s README for run instructions. To try the IT Ticket Priority Checker, run `python main.py` from its project folder.
 
 ## Project architecture
 
@@ -66,6 +67,8 @@ Explore [architecture diagrams](architecture-diagrams/README.md) for the existin
 | IT System Diagnostics Tool | Standard-library modules, system information | Planned |
 | IT Helpdesk Ticket System | JSON and persistence, CRUD, functional testing | Complete (v2.0) |
 | Automated File Backup Tool | File management, logging, JSON history and automation | Complete (v2.0) |
+| IT Ticket Priority Checker | Functions, validation loops and formatted output | Complete |
+| Jiu-Jitsu Round Timer | Tkinter, timer state, workout presets and automated tests | Complete |
 | Pixel Art Studio | Event handling, sprite animation and automated tests | Complete |
 | Dungeon Crawler | Pygame, room generation, skill trees and JSON saves | Expanded V2 |
 | Equipment Inventory Manager | Classes and objects | Planned |
