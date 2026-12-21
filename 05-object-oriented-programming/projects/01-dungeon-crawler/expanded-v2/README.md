@@ -2,9 +2,9 @@
 
 A top-down fantasy dungeon crawler built with Python and Pygame Community Edition. Start in the grotto, explore a generated floor, find the golden key, and unlock the exit to descend to the next floor.
 
-![Dungeon Crawler gameplay](game-preview.png)
+![Gameplay in a generated dungeon room](game-preview.png)
 
-[Menu preview](menu-preview.png) · [Room previews](rooms-preview.png)
+[Main menu](menu-preview.png) · [Dungeon entrance](entrance-preview.png) · [Skill tree](skills-preview.png)
 
 ## Run the game
 
@@ -50,6 +50,6 @@ Choose **Play** from the main menu. Use **Options** to switch between windowed a
 
 ## Verification
 
-The three Python files passed a syntax compilation check. For a desktop smoke test, start a run, enter the dungeon, cross into another room, and check that the minimap updates. Save from the menu, relaunch, and load the run to check persistence.
+The three Python files passed a syntax compilation check. A headless run with pygame-ce 2.5.8 rendered the main menu, dungeon entrance, a generated room, and the skill tree, then exited cleanly. For a desktop smoke test, start a run, enter the dungeon, cross into another room, and check that the minimap updates. Save from the menu, relaunch, and load the run to check persistence.
 
 [Earlier versions](../README.md)
